@@ -45,7 +45,12 @@ I build graphics and GPU systems in C++ and Python, with projects in Vulkan rend
   <img src="https://img.shields.io/badge/Slang-D00000?style=for-the-badge&logo=cplusplus&logoColor=white" />
 </p>
 
-**Distributed training:** PyTorch, DistributedDataParallel (DDP), NCCL, and Slurm.
+<p align="left">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/DDP-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch DistributedDataParallel (DDP)" />
+  <img src="https://img.shields.io/badge/NCCL-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="NVIDIA Collective Communications Library (NCCL)" />
+  <img src="https://img.shields.io/badge/Slurm-0078D4?style=for-the-badge" alt="Slurm Workload Manager" />
+</p>
 
 ---
 
