@@ -1,37 +1,39 @@
-<!-- Banner or header image -->
-<!-- <p align="center">
-  <img src="https://raw.githubusercontent.com/Richard080481/Richard080481/main/banner.png" alt="banner" width="80%">
-</p> -->
-<!-- Banner or header image -->
-<!-- <p align="center">
-  <img src="https://raw.githubusercontent.com/Richard080481/Richard080481/main/banner.png" alt="banner" width="80%">
-</p> -->
-
 <h1 align="center">Hi, I'm Yung-Hsiang (Richard) Wang</h1>
 <p align="center">
   Master’s student in <b>Computer Science</b> at <b>USC</b> <br>
-  Specializing in <b>Computer Graphics, Systems Architecture,</b> and <b>Optimization</b>
+  Focused on <b>Computer Graphics, GPU Systems,</b> and <b>Performance Optimization</b>
+</p>
+
+<p align="center">
+  <a href="https://richard080481.github.io/">Portfolio</a> &middot;
+  <a href="https://richard080481.github.io/assets/resume.pdf">Resume</a> &middot;
+  <a href="https://www.linkedin.com/in/richardyhw/">LinkedIn</a> &middot;
+  <a href="mailto:yh.richard.wang@gmail.com">Email</a>
 </p>
 
 ---
 
 ### About Me
-I love building **high-performance systems** that empower **real-time visual computing**. My projects bridge **low-level performance engineering** with **creative rendering**, reflecting my passion for system reliability and visual design.
-- **Currently focused on:** Vulkan, CUDA, Ray Tracing, and 3D Gaussian Splatting.
-- **Previously:** GPU Systems Driver Engineer Intern at **Qualcomm** & Student Volunteer at **SIGGRAPH 2026**.
-- **Academic:** M.S. in CS at USC | B.S. in EE & CS from NCHU.
+
+I build graphics and GPU systems in C++ and Python, with projects in Vulkan rendering, CUDA simulation, and distributed neural texture training.
+- **Currently focused on:** Vulkan, CUDA, PyTorch, and multi-GPU training with DDP/NCCL.
+- **Previously:** GPU Systems Driver Engineer Intern at **Qualcomm**, developing an AI-driven GPU test search agent for Vulkan feature and hardware validation; Student Volunteer at **SIGGRAPH 2026**.
+- **Academic:** M.S. student in Computer Science at USC | B.S. in Electrical Engineering and Computer Science from NCHU.
 
 ---
 
 ### Featured Projects
+
+- **[Scalable Neural Textures](https://github.com/Richard080481/scalable-neural-textures)** - PyTorch DDP/NCCL training on 1-4 NVIDIA A40 GPUs with Slurm; reduced single-GPU step time by **22.7%** and measured **1.19x speedup on four GPUs at fixed global batch 64**.
 - **[WizardChess](https://github.com/Richard080481/WizardChess)** - A Vulkan-based 3D chess engine built from scratch in C++ and GLSL.
-- **[3D Gaussian Splatting Reconstruction](https://github.com/Richard080481/)** - A 3DGS pipeline using COLMAP and CUDA, optimized for PSNR/SSIM improvements.
+- **[3D Gaussian Splatting Reconstruction](https://github.com/Richard080481/3DGS-Reconstruction)** - A 3DGS pipeline using COLMAP and CUDA, optimized for PSNR/SSIM improvements.
 - **[CUDA Particle Simulation](https://github.com/Richard080481/Cuda-Particle-Simulation)** - Parallel N-body simulation leveraging spatial partitioning.
 - **[User-Level Page Cache](https://github.com/Richard080481/User-Level-Page-Cache)** - Caching mechanism utilizing `dm-cache` to accelerate I/O and reduce kernel overhead.
 
 ---
 
 ### Tech Stack
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,cpp,python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vulkan/vulkan-original.svg" height="48" width="48" />
@@ -43,9 +45,12 @@ I love building **high-performance systems** that empower **real-time visual com
   <img src="https://img.shields.io/badge/Slang-D00000?style=for-the-badge&logo=cplusplus&logoColor=white" />
 </p>
 
+**Distributed training:** PyTorch, DistributedDataParallel (DDP), NCCL, and Slurm.
+
 ---
 
 ### GitHub Stats
+
 <p align="center">
   <img src="https://github-readme-stats-pink-two-94.vercel.app/api?username=Richard080481&show_icons=true&theme=tokyonight" height="150"/>
   <img src="https://github-readme-stats-pink-two-94.vercel.app/api/top-langs/?username=Richard080481&layout=compact&theme=tokyonight" height="150"/>
@@ -58,6 +63,7 @@ I love building **high-performance systems** that empower **real-time visual com
 ---
 
 ### Connect With Me
+
 <p align="center">
   <a href="mailto:yh.richard.wang@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/richardyhw/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
