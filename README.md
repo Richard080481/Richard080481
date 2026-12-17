@@ -56,5 +56,6 @@ Previously: GPU Systems Driver Engineer Intern at **Qualcomm** and Student Volun
 </p>
 
 <p align="center">
+  <!-- Refresh profile rendering for the growing contribution snake. -->
   <img src="https://raw.githubusercontent.com/Richard080481/Richard080481/output/usc-snake.svg" alt="Contribution snake animation" />
 </p>
